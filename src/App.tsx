@@ -1,21 +1,29 @@
 import "./App.css";
 import Card from "./components/Card";
-import CardBody from "./components/CarBody";
 import Titulo from "./Titulo";
+import List from "./components/List";
+import CarBody from "./components/CarBody";
 
 function App() {
+  const data = [
+    "Goku",
+    "Vegueta",
+    "Patineta",
+    "Sergio en mogueta",
+    "Maseta",
+  ];
+
   return (
     <>
+    
       <Titulo />
-      {/*<Card 
-        body={"Hola Mundo"}
-        head={"Hola Head"} 
-        numero={2} />*/}
-        <Card>
-        <CardBody
-        tittle = {"Hola MANO"}
-        text= {"Cuerpo del Sauu"}
-        </Card>
+      <Card>
+        <CarBody
+        title={"Hola carbody"}
+        text={"cuerpo del cARBOY"}
+        />
+        <List data={data} />
+      </Card>
     </>
   );
 }
